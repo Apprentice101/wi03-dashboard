@@ -1,8 +1,8 @@
 {
   "version": "1",
-  "dataAsOf": "2026-11-18",
-  "updatedAt": "2026-11-18T12:38:35.358Z",
-  "exportedAt": "2026-11-18T12:44:20.882Z",
+  "dataAsOf": "2026-11-25",
+  "updatedAt": "2026-11-25T13:47:20.496Z",
+  "exportedAt": "2026-11-25T13:52:57.729Z",
   "districtCode": "WI-03",
   "data": {
     "DISTRICT": {
@@ -114,7 +114,7 @@
         "sourceType": "statutory",
         "hierarchyLevel": 3,
         "dateAccessed": "2026-06-11",
-        "lastVerified": "2026-11-04",
+        "lastVerified": "2026-11-25",
         "confidence": "high"
       },
       "src-lacrosse-county-clerk": {
@@ -186,7 +186,7 @@
         "sourceType": "secondary",
         "hierarchyLevel": 4,
         "dateAccessed": "2026-06-11",
-        "lastVerified": "2026-11-18",
+        "lastVerified": "2026-11-25",
         "confidence": "high"
       },
       "src-wispolitics": {
@@ -1981,17 +1981,17 @@
       }
     ],
     "LAST_REFRESH": {
-      "id": "run-2026-11-18-wi03-auto",
-      "startedAt": "2026-11-18T12:36:25.473Z",
-      "completedAt": "2026-11-18T12:38:35.358Z",
+      "id": "run-2026-11-25-wi03-auto",
+      "startedAt": "2026-11-25T13:47:15.072Z",
+      "completedAt": "2026-11-25T13:47:20.496Z",
       "triggerType": "scheduled",
-      "sourcesChecked": 35,
+      "sourcesChecked": 33,
       "updatesCreated": 0,
       "conflictsCreated": 0,
       "errors": [],
-      "summary": "Automated refresh completed 2026-11-18 for WI-03. Sources checked: 35. LLM verifications: 35. 1 lastVerified bump on unchanged sources."
+      "summary": "Automated refresh completed 2026-11-25 for WI-03. Sources checked: 33. LLM verifications: 22. 2 lastVerified bumps on unchanged sources."
     },
-    "NEXT_REFRESH_AT": "2026-11-25T12:38:35.358Z",
+    "NEXT_REFRESH_AT": "2026-12-02T13:47:20.496Z",
     "WEEKLY_REPORT": {
       "id": "wr-wi03-2026-w24",
       "periodStart": "2026-06-08",
