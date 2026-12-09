@@ -1,8 +1,8 @@
 {
   "version": "1",
-  "dataAsOf": "2026-12-03",
-  "updatedAt": "2026-12-03T03:21:46.499Z",
-  "exportedAt": "2026-12-03T03:27:28.935Z",
+  "dataAsOf": "2026-12-09",
+  "updatedAt": "2026-12-09T17:36:54.908Z",
+  "exportedAt": "2026-12-09T17:42:52.477Z",
   "districtCode": "WI-03",
   "data": {
     "DISTRICT": {
@@ -186,7 +186,7 @@
         "sourceType": "secondary",
         "hierarchyLevel": 4,
         "dateAccessed": "2026-06-11",
-        "lastVerified": "2026-12-03",
+        "lastVerified": "2026-12-09",
         "confidence": "high"
       },
       "src-wispolitics": {
@@ -1981,17 +1981,17 @@
       }
     ],
     "LAST_REFRESH": {
-      "id": "run-2026-12-03-wi03-auto",
-      "startedAt": "2026-12-03T03:21:41.757Z",
-      "completedAt": "2026-12-03T03:21:46.499Z",
+      "id": "run-2026-12-09-wi03-auto",
+      "startedAt": "2026-12-09T17:34:43.736Z",
+      "completedAt": "2026-12-09T17:36:54.908Z",
       "triggerType": "scheduled",
-      "sourcesChecked": 33,
+      "sourcesChecked": 35,
       "updatesCreated": 0,
       "conflictsCreated": 0,
       "errors": [],
-      "summary": "Automated refresh completed 2026-12-03 for WI-03. Sources checked: 33. LLM verifications: 23. 2 lastVerified bumps on unchanged sources."
+      "summary": "Automated refresh completed 2026-12-09 for WI-03. Sources checked: 35. LLM verifications: 35. 1 lastVerified bump on unchanged sources."
     },
-    "NEXT_REFRESH_AT": "2026-12-10T03:21:46.499Z",
+    "NEXT_REFRESH_AT": "2026-12-16T17:36:54.908Z",
     "WEEKLY_REPORT": {
       "id": "wr-wi03-2026-w24",
       "periodStart": "2026-06-08",
